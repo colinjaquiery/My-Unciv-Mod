@@ -1,7 +1,7 @@
 [
 	{
 		"name": "England",
-		"leaderName": "Elizabeth II",
+		"leaderName": "Elizabeth",
 		"adjective": ["English"],
 		"startBias": ["Coast"],
 		"preferredVictoryType": "Diplomatic",
