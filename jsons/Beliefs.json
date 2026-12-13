@@ -3,7 +3,7 @@
     {
         "name": "Celebration of Life",
         "type": "Follower",
-        "uniques": ["[+10]% growth [in this city]"]
+        "uniques": ["[+15]% growth [in this city]"]
         // Preferably I would not have a cityFilter here, but doing so requires no additional implementation
     },
     {
@@ -41,49 +41,14 @@
         "uniques": ["[+2 Culture] from every [Temple] <in cities with at least [5] [Followers of this Religion]>"]
     },
     {
-        "name": "Divine inspiration",
-        "type": "Follower",
-        "uniques": ["[+2 Faith] from every [Wonder]"]
-    },
-    {
         "name": "Feed the World",
         "type": "Follower",
         "uniques": ["[+1 Food] from every [Shrine]", "[+1 Food] from every [Temple]"]
     },
     {
-        "name": "Guruship",
-        "type": "Follower",
-        "uniques": ["[+2 Production] [in cities following this religion] <in cities with at least [1] [Specialists]>"]
-    },
-    {
-        "name": "Holy Warriors",
-        "type": "Follower",
-        "uniques": ["May buy [{pre-[Industrial era]} {Military} {Land}] units with [Faith] for [2] times their normal Production cost <in [in cities following this religion] cities>"]
-    },
-    {
-        "name": "Liturgical Drama",
-        "type": "Follower",
-        "uniques": ["[+1 Faith] from every [Amphitheater] <in cities with at least [3] [Followers of this Religion]>"]
-    },
-    {
         "name": "Monasteries",
         "type": "Follower",
         "uniques": ["May buy [Monastery] buildings for [150] [Faith] [in cities following this religion]"]
-    },
-    {
-        "name": "Mosques",
-        "type": "Follower",
-        "uniques": ["May buy [Mosque] buildings with [Faith] [in cities following this religion]"]
-    },
-    {
-        "name": "Pagodas",
-        "type": "Follower",
-        "uniques": ["May buy [Pagoda] buildings with [Faith] [in cities following this religion]"]
-    },
-    {
-        "name": "Peace Gardens",
-        "type": "Follower",
-        "uniques": ["[+2 Happiness] from every [Garden]"]
     },
     {
         "name": "Religious Art",
