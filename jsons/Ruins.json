@@ -24,7 +24,7 @@
 "name": "squatters wishing to to great things under your rule", 
 "notification": "A Great Person has joined us!", 
 "weight": 1
-"uniques": ["Free [Free Great Person] found in the ruins"], 
+"uniques": ["Free [Great Person] found in the ruins"], 
 "excludedDifficulties": ["Immortal","Deity"] 
 },
 { 
